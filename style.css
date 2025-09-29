@@ -1,0 +1,219 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: white;
+    margin-top: 90px;
+    margin-left: 50px;
+    margin-right: 70px;
+}
+.html{
+    margin-bottom:  23px;
+}
+.green{
+    display: flex;
+    margin-bottom: 25px;
+}
+.home{
+    padding: 12px;
+    border: 2px solid lightgreen;    
+    background-color: lightgreen;
+    border-radius: 2px;
+}
+.home:hover{
+        cursor: pointer;
+        background-color: rgb(5, 152, 98);
+}
+.next{
+    padding: 12px;
+    background-color: lightgreen;
+    border-radius: 2px;
+    margin-left: 1100px;
+}
+.next:hover{
+    cursor: pointer;
+    background-color: rgb(5, 152, 98);
+}
+.head{
+    border-bottom: 1px solid gray;
+}
+.learn {
+    margin-top: 20px;
+}
+.paragraph{
+    margin-top: 20px;
+
+}
+.main{
+    margin-top: 20px;
+    display: flex;
+}
+.reen{
+    justify-content: center;
+    align-items: center;
+    text-align: center;   
+    padding: 30px;
+    background-color: rgb(230, 246, 240);
+}
+.pink{
+    justify-content: center;
+    align-items: center;
+    text-align: center;   
+    padding: 30px;
+    background-color: rgb(244, 239, 254);
+}
+.or{
+    justify-content: center;
+    align-items: center;
+    text-align: center;   
+    margin-top: 70px;
+    color: black;
+}
+.firstlink{
+    text-decoration: none;
+    color: white;
+}
+.link1{
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: green;
+    border: none;
+}
+.link1:hover{
+    background-color: darkgreen;
+}
+.link2{
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(125, 83, 1800);
+    border: none;
+}
+.link2:hover{
+    background-color: rgb(125, 83, 204);
+}
+.dash{
+    margin-top: 20px;
+    border: 3px solid gray;
+    border-radius: 5px;
+}
+.tip1{
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.dash2{
+    border: 1px solid gray; 
+}
+.learning{
+    margin-top: 40px;
+}
+.with{
+    margin-top: 20px;
+}
+.primarycont{
+    margin-top: 30px;
+    background-color: rgb(231, 233, 235);
+    border: 1px solid rgb(231, 233, 235);
+}
+.example2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+.secondarycont{
+    border-left: 3px solid green;
+    margin-left: 40px;
+    background-color: white;
+}
+span{
+    margin-left: 0px;
+}
+.tertiarycont{
+    margin-top: 20px;
+    margin-right: 1050px;
+    margin-left: 40px;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    background-color: green;
+    margin-bottom: 20px;
+}
+.tertiarycont:hover{
+    background-color: darkgreen;
+}
+.click{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.dash3{
+    border: 1px solid gray; 
+}
+.example3{
+    margin-top: 40px;
+}
+.tutorial{
+    margin-top: 30px;
+}
+.see{
+    margin-top: 30px;
+}
+.see2{
+    color: black;
+    text-decoration: none;
+    background-color: rgb(231, 233, 235);
+    border-radius: 5px;
+    margin-right: 1010px;
+    padding: 5px 25px 5px 25px;
+}
+.see2:hover{
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+}
+.dash4{
+    border: 1px solid gray; 
+    margin-top: 20px;
+}
+.ads{
+    margin-top: 30px;
+    color: blue;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 15px;
+}
+.dash5{
+    border: 1px solid gray; 
+    margin-top: 20px;
+}
+.ref{
+    margin-top: 20px;
+}
+.text{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.table:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.tr2, .tr3, .tr4, .tr5, .tr6{
+    display: flex;
+    margin-left: 90px ;
+    margin-top: 90px;
+}
+.table{
+    padding: 20px 90px 20px 90px;
+    background-color: rgb(220, 220, 250);
+    width: 60%;
+    margin-left: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    border-radius: 3px;
+}
